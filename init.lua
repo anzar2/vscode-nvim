@@ -50,6 +50,13 @@ if vim.g.vscode then
             end
         },
         {
+            mode = "n",
+            keys = "<S-Tab>",
+            action = function ()
+                vscode.action("workbench.action.previousEditor")
+            end
+        },
+        {
             mode = "n", keys = "<leader>e",
             action = function()
                 vscode.action("workbench.action.toggleSidebarVisibility")
